@@ -1,54 +1,62 @@
-# Hey, I'm Niraj Patil! 👋
+# Hey, I'm Niraj Patil 👋
 
-[![Typing Animation](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=500&color=22D3EE&width=500&lines=Tech+Learner;Finance+Curious;Modeling+Systems+with+Code)](https://git.io/typing-svg)
+[![Typing Animation](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=500&color=22D3EE&width=650&lines=Public+Sector+%26+Governance;Climate+%26+Sustainability;Data%2C+Analytics+%26+Technology)](https://git.io/typing-svg)
 
-## About Me  
-I'm Niraj—a curious mind exploring how **data, code, and decision-making** intersect.
+## About Me
 
-I currently work in tech, but I've been diving deep into the **fundamentals of finance**, risk modeling, and quantitative systems. My recent focus has been on exploring how technical systems can support **financial insight**, especially in domains like **credit risk**, valuation, and predictive modeling.
+I’m a Maharashtra Chief Minister’s Fellow working at the intersection of **public-sector implementation, sustainability, and data-driven decision-making**.
 
-This GitHub is where I experiment, build, and document that journey. Some projects are pure tech. Some blend in finance. Others are stepping stones.
+I previously spent about two years at **EY**, supporting supply-chain operations, analytics, and process improvement for international teams. I’m now applying that analytical and technology background to public-sector challenges in Maharashtra, while building my understanding of climate finance, ESG, and project economics.
 
----
+I hold a B.Tech in Electronics and Telecommunications from KJSCE and am pursuing a postgraduate certificate in Technology, Development & Public Policy at IIT Bombay as part of the fellowship.
 
-## 🏗️ Ongoing Projects
+This GitHub brings together my technology projects and my ongoing learning in public policy, sustainability, and finance.
 
-| Project | Description | Link |
-|--------|-------------|------|
-| **Credit Risk Modeling** | A traditional Probability of Default (PD) modeling project using WOE/IV and scorecard logic. Currently in preprocessing phase. | [Credit-Risk-Modeling](https://github.com/nirajpatil02/Credit-Risk-Modeling) |
-| **LoanVista** | A Power BI dashboard built for loan portfolio insights, designed for upper management decision-making. | [LoanVista](https://github.com/nirajpatil02/LoanVista) |
+## Current Work & Learning
 
----
+As a Chief Minister’s Fellow with the Government of Maharashtra, my work has included:
 
-## 🚀 Completed Projects
+- Coordinating with district administration and an implementation partner on a **proposed ₹5 crore CSR-funded hydroponics project**.
+- Screening 40+ public sustainability reports to identify companies whose stated priorities may align with district initiatives.
+- Drafting proposed terms for a district carbon-credit MoU and coordinating interagency review.
+- Mapping villages and organizing land-record collection to support restoration planning.
 
-| Project | Description | Tech Stack | Link |
-|--------|-------------|------------|------|
-| **StreamOps** | Fully containerized data pipeline built with real-time components. | Kafka, Spark, Airflow, Cassandra, Docker | [StreamOps](https://github.com/nirajpatil02/StreamOps-A-Containerized-Kafka-Spark-Airflow-Pipeline) |
-| **SQL Data Warehouse** | Built medallion architecture in PostgreSQL + visualized with Power BI. | PostgreSQL, Power BI | [Data Warehouse Project](https://github.com/nirajpatil02/sql-data-warehouse-project) |
-| **YouTube Analytics in AWS** | End-to-end ETL on AWS for YouTube video performance. | S3, Glue, Lambda, PySpark | [AWS DE Project](https://github.com/nirajpatil02/youtube-DE-analysis) |
+These are developing projects; proposals and early-stage analysis should not be read as completed implementation outcomes.
 
----
+I’m currently learning more about **financial modeling, climate finance, ESG measurement, and project economics**.
 
-## 🧰 Tools I’ve Used
-<p align="left"> 
-  <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" alt="Python" height="45"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg" alt="AWS" height="45"/> 
-  <img src="https://upload.wikimedia.org/wikipedia/commons/f/f3/Apache_Spark_logo.svg" alt="Spark" height="45"/> 
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/01/Apache_Kafka_logo.svg" alt="Kafka" height="45"/> 
-  <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Postgresql_elephant.svg" alt="PostgreSQL" height="45"/> 
-  <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Docker_%28container_engine%29_logo.svg" alt="Docker" height="45"/> 
-  <img src="https://upload.wikimedia.org/wikipedia/commons/d/de/AirflowLogo.png" alt="Airflow" height="45"/> 
-</p>
+## Selected Projects
 
----
+### Data, Analytics & Finance
 
-## 🗂 Currently Learning  
-- Probability and statistics from a quant lens  
-- Interpretable ML for finance  
-- SQL for reporting and modeling  
-- Basics of asset pricing and financial statements  
+| Project | What it explores | Tools | Repository |
+|---|---|---|---|
+| **Credit Risk Modeling** | Traditional probability-of-default modeling using WOE/IV and scorecard methods; currently in preprocessing. | Python, statistics, machine learning | [Credit-Risk-Modeling](https://github.com/nirajpatil02/Credit-Risk-Modeling) |
+| **LoanVista** | Power BI dashboard for loan portfolio insights and management decision-making. | Power BI | [LoanVista](https://github.com/nirajpatil02/LoanVista) |
 
----
+### Data Engineering & Technology
 
-If you're working at the intersection of **code, finance, and modeling**, let’s connect 📬
+These earlier projects remain part of my portfolio and show the technical foundation I bring to analytical and public-sector work.
+
+| Project | What I built | Tools | Repository |
+|---|---|---|---|
+| **StreamOps** | Containerized data pipeline with real-time processing components. | Kafka, Spark, Airflow, Cassandra, Docker | [StreamOps](https://github.com/nirajpatil02/StreamOps-A-Containerized-Kafka-Spark-Airflow-Pipeline) |
+| **SQL Data Warehouse** | Medallion-style data warehouse in PostgreSQL with Power BI visualizations. | PostgreSQL, Power BI | [Data Warehouse Project](https://github.com/nirajpatil02/sql-data-warehouse-project) |
+| **YouTube Analytics in AWS** | End-to-end ETL workflow for YouTube performance data. | S3, Glue, Lambda, PySpark | [AWS Data Engineering Project](https://github.com/nirajpatil02/youtube-DE-analysis) |
+
+## Experience Highlights
+
+- **Maharashtra CM Fellowship:** Cross-agency coordination, public-sector project planning, ESG report screening, and geospatial analysis.
+- **EY:** Built an 8+ KPI tracker that helped improve SLA performance from 60–70% to 90%+; coordinated resolution of 280+ high-priority supply-chain issues.
+- **EY:** Created operational analytics and visualizations that saved 60+ hours of executive review time across 12+ client engagements.
+
+## Tools & Skills
+
+**Analytics:** Excel, Power BI, SQL, PostgreSQL, Python  
+**Data Engineering:** AWS, PySpark, Kafka, Spark, Airflow, Cassandra, Docker  
+**Public-sector & geospatial work:** Stakeholder coordination, process improvement, QGIS  
+**Growing focus:** ESG, climate finance, financial modeling, and project economics
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/niraj-patil-linked/)
